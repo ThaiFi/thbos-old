@@ -49,7 +49,7 @@ alloy-signer.workspace = true
 alloy-signer-local.workspace = true
 alloy-primitives = { workspace = true, features = ["rand"] }
 eyre.workspace = true
-minicbor = { version = "=2.3.0", features = ["alloc"] }
+minicbor = { version = "=2.3.1", features = ["alloc"] }
 p256.workspace = true
 p384 = { workspace = true, features = ["serde"] }
 rand_08.workspace = true
